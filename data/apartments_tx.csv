@@ -1,0 +1,11 @@
+name,city,bedrooms,bathrooms,rent,pet_friendly,parking,amenities,contact_phone
+Lone Star Heights,Dallas,1,1,1350,Yes,Garage,"Pool;Gym;In-unit laundry;Gated access",555-0100
+Trinity River Flats,Dallas,2,2,1850,Yes,Covered,"Pool;Dog park;In-unit laundry",555-0101
+Capital View Residences,Austin,1,1,1500,Yes,Street,"Rooftop deck;Gym;Co-working space",555-0102
+Hill Country Lofts,Austin,2,2,2100,Yes,Garage,"Pool;Gym;In-unit laundry;EV charging",555-0103
+Bayou Oaks,Houston,1,1,1200,Yes,Surface,"Pool;Fitness center;Business center",555-0104
+Gulf Breeze Apartments,Houston,3,2,1950,No,Garage,"Playground;On-site maintenance;Storage units",555-0105
+Alamo City Flats,San Antonio,1,1,1100,Yes,Surface,"Pool;Laundry facility;Fitness center",555-0106
+Riverwalk Point,San Antonio,2,2,1550,Yes,Covered,"Pool;Gym;Riverside trail access",555-0107
+Panhandle Place,Amarillo,2,1,950,Yes,Surface,"Laundry facility;On-site management",555-0108
+Bluebonnet Meadows,Waco,2,2,1300,Yes,Surface,"Pool;Dog park;Clubhouse",555-0109
